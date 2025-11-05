@@ -1,0 +1,20 @@
+.status {
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.status.success {
+  color: #38b000;
+}
+
+.status.error {
+  background-color: #ffe0cc;
+  color: #cc3300;
+}
+
+.status.lock {
+  color: #38b000;
+}

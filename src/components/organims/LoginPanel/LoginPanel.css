@@ -1,0 +1,39 @@
+.login-panel {
+  max-width: 380px;
+  margin: auto;
+  padding: 40px 30px;
+  border-radius: 12px;
+  background-color: #fff;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.login-panel img {
+  width: 90px;
+  margin-bottom: 10px;
+}
+
+.login-panel h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.login-panel h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.login-panel p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Añadimos transición suave cuando cambia el contenido */
+.login-panel {
+  transition: 0.4s ease all;
+}

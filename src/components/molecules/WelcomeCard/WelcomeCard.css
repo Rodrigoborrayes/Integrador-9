@@ -1,0 +1,21 @@
+.welcome-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.welcome-card h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

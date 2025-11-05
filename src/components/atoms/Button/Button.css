@@ -1,0 +1,29 @@
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn.primary {
+  background-color: #38b000;
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #2d9000;
+}
+
+.btn.secondary {
+  background-color: transparent;
+  border: 1.5px solid #38b000;
+  color: #38b000;
+}
+
+.btn.secondary:hover {
+  background-color: #38b000;
+  color: white;
+}

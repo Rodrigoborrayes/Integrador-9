@@ -1,0 +1,28 @@
+.input-container {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-wrapper input:focus {
+  border-color: #38b000;
+}
+
+.input-icon {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  opacity: 0.6;
+}
